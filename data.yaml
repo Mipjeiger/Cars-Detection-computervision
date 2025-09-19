@@ -1,0 +1,6 @@
+path: C:\Users\User\AppData\Roaming\Python\Python313\site-packages\Computer-Vision\Cars Detection
+train: C:\Users\User\AppData\Roaming\Python\Python313\site-packages\Computer-Vision\Cars Detection\train\images
+val: C:\Users\User\AppData\Roaming\Python\Python313\site-packages\Computer-Vision\Cars Detection\valid\images
+
+nc: 5
+names: ['Ambulance', 'Bus', 'Car', 'Motorcycle', 'Truck']
